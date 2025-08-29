@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.RadioMenuItem?>
+<?import javafx.scene.control.SeparatorMenuItem?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane fx:id="gridPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.com.ae2dms.Controller.GamePaneController">
+  <columnConstraints>
+    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+  </columnConstraints>
+  <rowConstraints>
+      <RowConstraints maxHeight="234.79999389648438" minHeight="10.0" prefHeight="41.80001602172851" vgrow="NEVER" />
+  </rowConstraints>
+   <children>
+      <MenuBar prefHeight="97.0" prefWidth="600.0">
+         <menus>
+            <Menu mnemonicParsing="false" text="File">
+               <items>
+                  <MenuItem mnemonicParsing="false" onAction="#onClickSaveGame" text="Save Game" />
+                  <MenuItem mnemonicParsing="false" onAction="#onClickLoadGame" text="Load Game" />
+                  <SeparatorMenuItem mnemonicParsing="false" />
+                  <MenuItem mnemonicParsing="false" onAction="#onClickExit" text="Exit" />
+               </items>
+            </Menu>
+            <Menu mnemonicParsing="false" text="Level">
+               <items>
+                  <MenuItem mnemonicParsing="false" onAction="#onClickUndo" text="Undo" />
+                  <RadioMenuItem mnemonicParsing="false" onAction="#onClickToggleMusic" text="Toggle Music" />
+                  <RadioMenuItem mnemonicParsing="false" onAction="#onClickToggleDebug" text="Toggle Debug" />
+                  <SeparatorMenuItem mnemonicParsing="false" />
+                  <MenuItem mnemonicParsing="false" onAction="#onClickResetLevel" text="Reset Level" />
+                  <MenuItem fx:id="previousLevel" mnemonicParsing="false" onAction="#onClickPreviousLevel" text="Previous Level" />
+                  <MenuItem fx:id="nextLevel" mnemonicParsing="false" onAction="#onClickNextLevel" text="Next Level" />
+               </items>
+            </Menu>
+            <Menu mnemonicParsing="false" text="Theme">
+              <items>
+                <MenuItem mnemonicParsing="false" onAction="#onClickThemeForest" text="Forest" />
+                  <MenuItem mnemonicParsing="false" onAction="#onClickThemeConstruction" text="Construction Site" />
+              </items>
+            </Menu>
+            <Menu mnemonicParsing="false" text="About">
+               <items>
+                  <MenuItem mnemonicParsing="false" onAction="#onClickShowAbout" text="About This Game" />
+               </items>
+            </Menu>
+         </menus>
+      </MenuBar>
+   </children>
+</GridPane>
